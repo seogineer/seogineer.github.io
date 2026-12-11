@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개굴상회 · 슬픈 개구리 스티커 8종 — Seogineer</title>
+<meta name="description" content="출근도 퇴근도 멍도 짠도, 다 닮은 오리지널 개구리 스티커 8종. AI로 그리고 직접 다듬은 메신저 스티커 세트를 구경해 보세요.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="개굴상회 · 슬픈 개구리 스티커 8종">
+<meta property="og:description" content="출근도 퇴근도 멍도 짠도, 다 닮은 오리지널 개구리 스티커 8종 · Seogineer">
+<meta property="og:image" content="https://seogineer.github.io/seogineer-frog-stickers/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/main.png">
+<link rel="apple-touch-icon" href="img/main.png">
+<style>
+  :root{
+    --bg:#f3f9ee;
+    --bg-soft:#e8f3df;
+    --card:#ffffff;
+    --ink:#20301f;
+    --ink-soft:#5c6e59;
+    --green:#3f7d3a;
+    --green-deep:#285325;
+    --lime:#a8d586;
+    --pink:#f4b6c2;
+    --line:#dbe8d2;
+    --radius:22px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:
+      radial-gradient(1100px 520px at 12% -8%, #e2f2d6 0%, rgba(226,242,214,0) 62%),
+      radial-gradient(900px 460px at 96% 4%, #fdeef1 0%, rgba(253,238,241,0) 58%),
+      var(--bg);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Noto Sans CJK KR","Segoe UI",Roboto,sans-serif;
+    -webkit-font-smoothing:antialiased;
+    line-height:1.65;
+    word-break:keep-all;
+  }
+  a{color:var(--green-deep)}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+
+  /* ---------- top bar ---------- */
+  header.bar{
+    position:sticky;top:0;z-index:20;
+    backdrop-filter:blur(12px);
+    background:rgba(243,249,238,.82);
+    border-bottom:1px solid rgba(63,125,58,.10);
+  }
+  .bar-in{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 0}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--green-deep);text-decoration:none;font-size:17px;letter-spacing:-.01em}
+  .brand img{width:34px;height:34px;object-fit:contain}
+  .brand small{font-weight:500;color:var(--ink-soft);font-size:12px;letter-spacing:.02em}
+  nav.links{display:flex;gap:6px;flex-wrap:wrap}
+  nav.links a{
+    text-decoration:none;color:var(--ink-soft);font-size:13.5px;padding:7px 12px;border-radius:999px;
+    transition:background .15s ease,color .15s ease;
+  }
+  nav.links a:hover{background:#fff;color:var(--green-deep)}
+
+  /* ---------- hero ---------- */
+  .hero{padding:54px 0 18px}
+  .hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:34px;align-items:center}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    background:#fff;border:1px solid var(--line);color:var(--green-deep);
+    font-size:12.5px;font-weight:600;letter-spacing:.02em;
+    padding:7px 13px;border-radius:999px;
+  }
+  h1{
+    font-size:clamp(34px,5.2vw,56px);line-height:1.16;letter-spacing:-.03em;
+    margin:16px 0 12px;color:var(--green-deep);font-weight:800;
+  }
+  h1 .dot{color:var(--lime)}
+  .lede{font-size:clamp(15px,1.9vw,17.5px);color:var(--ink-soft);margin:0 0 22px;max-width:44ch}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+  .chip{
+    background:#fff;border:1px solid var(--line);border-radius:999px;
+    padding:6px 12px;font-size:12.5px;color:var(--ink-soft)
+  }
+  .chip b{color:var(--green-deep);font-weight:700}
+  .cta{display:flex;gap:10px;flex-wrap:wrap}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;text-decoration:none;
+    padding:13px 22px;border-radius:14px;font-weight:700;font-size:15px;
+  }
+  .btn.primary{background:var(--green);color:#fff;box-shadow:0 10px 22px -12px rgba(40,83,37,.7)}
+  .btn.primary:hover{background:var(--green-deep)}
+  .btn.ghost{background:#fff;color:var(--green-deep);border:1px solid var(--line)}
+
+  .hero-art{position:relative;display:flex;justify-content:center}
+  .art-card{
+    position:relative;width:100%;max-width:420px;aspect-ratio:1/1;
+    background:
+      radial-gradient(circle at 30% 24%, #ffffff 0%, #f0f8e8 62%, #e6f2da 100%);
+    border:1px solid var(--line);border-radius:36px;
+    display:flex;align-items:center;justify-content:center;
+    box-shadow:0 26px 50px -34px rgba(40,83,37,.55);
+    overflow:hidden;
+  }
+  .art-card img{width:74%;height:auto;object-fit:contain;filter:drop-shadow(0 12px 14px rgba(60,110,50,.12))}
+  .art-card .spark{position:absolute;font-size:20px;opacity:.7}
+  .art-card .s1{top:12%;right:14%}
+  .art-card .s2{bottom:16%;left:12%}
+  .art-card .s3{top:22%;left:16%;font-size:14px}
+  .badge-float{
+    position:absolute;bottom:-12px;left:50%;transform:translateX(-50%);
+    background:#20301f;color:#fff;font-size:12.5px;font-weight:600;
+    padding:8px 16px;border-radius:999px;white-space:nowrap;
+    box-shadow:0 10px 22px -14px rgba(0,0,0,.6);
+  }
+
+  /* ---------- sections ---------- */
+  section{padding:52px 0}
+  .sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+  h2{font-size:clamp(22px,3vw,29px);letter-spacing:-.02em;margin:0;color:var(--green-deep);font-weight:800}
+  .sec-head p{margin:6px 0 0;color:var(--ink-soft);font-size:14.5px}
+  .rule{flex:1;height:1px;background:linear-gradient(90deg,var(--line),rgba(219,232,210,0))}
+
+  /* sticker cards */
+  .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:14px 14px 16px;display:flex;flex-direction:column;gap:10px;
+    transition:transform .18s ease, box-shadow .18s ease;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:0 20px 32px -26px rgba(40,83,37,.6)}
+  .thumb{
+    position:relative;border-radius:16px;overflow:hidden;
+    background:
+      linear-gradient(45deg,#f2f8ec 25%,transparent 25%) 0 0/16px 16px,
+      linear-gradient(45deg,transparent 75%,#f2f8ec 75%) 0 0/16px 16px,
+      linear-gradient(45deg,transparent 75%,#f2f8ec 75%) 8px -8px/16px 16px,
+      linear-gradient(45deg,#f2f8ec 25%,#fbfdf8 25%) 8px -8px/16px 16px;
+    aspect-ratio:370/320;display:flex;align-items:center;justify-content:center;
+  }
+  .thumb img{width:88%;height:auto}
+  .num{
+    position:absolute;top:8px;left:9px;font-size:11px;font-weight:700;color:#8aa483;
+    background:rgba(255,255,255,.85);border-radius:6px;padding:1px 6px;letter-spacing:.04em
+  }
+  .card h3{margin:0;font-size:15px;letter-spacing:-.01em;color:var(--ink)}
+  .card p{margin:0;font-size:13px;color:var(--ink-soft);line-height:1.5}
+
+  /* wide preview */
+  .wide{
+    background:#fff;border:1px solid var(--line);border-radius:26px;padding:16px;
+    box-shadow:0 24px 46px -40px rgba(40,83,37,.6)
+  }
+  .wide img{width:100%;height:auto;display:block;border-radius:14px}
+  .wide figcaption{margin:12px 4px 2px;font-size:13px;color:var(--ink-soft)}
+
+  /* spec + process */
+  .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+  .panel{
+    background:#fff;border:1px solid var(--line);border-radius:24px;padding:24px
+  }
+  .panel h3{margin:0 0 14px;font-size:16.5px;color:var(--green-deep)}
+  dl.spec{margin:0;display:grid;gap:2px}
+  dl.spec div{display:flex;justify-content:space-between;gap:14px;padding:10px 2px;border-bottom:1px dashed var(--line);font-size:14px}
+  dl.spec div:last-child{border-bottom:0}
+  dl.spec dt{color:var(--ink-soft)}
+  dl.spec dd{margin:0;font-weight:700;color:var(--ink);text-align:right}
+  ol.steps{margin:0;padding:0;list-style:none;counter-reset:s}
+  ol.steps li{
+    counter-increment:s;position:relative;padding:0 0 16px 40px;font-size:14px;color:var(--ink-soft)
+  }
+  ol.steps li:last-child{padding-bottom:0}
+  ol.steps li::before{
+    content:counter(s);position:absolute;left:0;top:-1px;width:26px;height:26px;border-radius:50%;
+    background:var(--bg-soft);color:var(--green-deep);font-weight:800;font-size:12.5px;
+    display:flex;align-items:center;justify-content:center
+  }
+  ol.steps b{color:var(--ink)}
+  .mini-row{display:flex;gap:22px;align-items:center;margin-top:6px}
+  .mini{background:var(--bg-soft);border-radius:18px;padding:12px;text-align:center;flex:1}
+  .mini img{max-width:100%;height:auto;display:block;margin:0 auto 8px}
+  .mini span{font-size:12px;color:var(--ink-soft)}
+  .mini.main img{width:132px}
+  .mini.tab img{width:96px}
+
+  /* maker */
+  .maker{
+    display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:center;
+    background:linear-gradient(135deg,#ffffff 0%,#f4faee 100%);
+    border:1px solid var(--line);border-radius:26px;padding:24px
+  }
+  .maker img{width:74px;height:74px;object-fit:contain;background:var(--bg-soft);border-radius:20px;padding:8px}
+  .maker h3{margin:0 0 6px;font-size:17px;color:var(--green-deep)}
+  .maker p{margin:0;font-size:14px;color:var(--ink-soft)}
+
+  .note{
+    margin-top:20px;font-size:13px;color:var(--ink-soft);
+    background:#fff;border:1px solid var(--line);border-left:4px solid var(--lime);
+    border-radius:14px;padding:14px 16px
+  }
+
+  footer{
+    margin-top:20px;padding:30px 0 46px;border-top:1px solid var(--line);
+    color:var(--ink-soft);font-size:13px
+  }
+  .foot-in{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;align-items:center}
+  .foot-in .frog{color:var(--green-deep);font-weight:700}
+
+  @media (max-width:900px){
+    .hero-grid{grid-template-columns:1fr;gap:26px}
+    .hero-art{order:-1}
+    .art-card{max-width:320px}
+    .grid{grid-template-columns:repeat(2,1fr)}
+    .two{grid-template-columns:1fr}
+  }
+  @media (max-width:560px){
+    .hero{padding:32px 0 8px}
+    section{padding:40px 0}
+    .bar-in{padding:9px 0}
+    nav.links a{padding:6px 9px;font-size:12.5px}
+    .card{padding:11px 11px 13px;border-radius:18px}
+    .card h3{font-size:14px}
+    .card p{font-size:12px}
+    .maker{grid-template-columns:1fr}
+    .panel{padding:19px}
+    .cta .btn{flex:1;justify-content:center}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="bar">
+  <div class="wrap bar-in">
+    <a class="brand" href="#top">
+      <img src="img/main.png" alt="개구리 캐릭터">
+      <span>개굴상회<br><small>Seogineer</small></span>
+    </a>
+    <nav class="links">
+      <a href="#stickers">스티커 8종</a>
+      <a href="#preview">한눈에 보기</a>
+      <a href="#spec">규격·제작</a>
+      <a href="#maker">만든 사람</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap hero">
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow">🐸 오리지널 캐릭터 · 스티커 8종</span>
+        <h1>아직, 개굴<span class="dot">.</span></h1>
+        <p class="lede">
+          출근길엔 피곤하고, 퇴근길엔 신나고, 가끔은 그냥 멍합니다.
+          그 흔한 하루의 표정을 <b>동글동글한 연두 개구리</b> 여덟 마리에 담았어요.
+        </p>
+        <div class="chips">
+          <span class="chip"><b>8종</b> 표정 스티커</span>
+          <span class="chip"><b>370×320</b> 투명 PNG</span>
+          <span class="chip"><b>100%</b> 오리지널 캐릭터</span>
+          <span class="chip"><b>AI</b> 생성 + 직접 다듬기</span>
+        </div>
+        <div class="cta">
+          <a class="btn primary" href="#stickers">스티커 구경하기 →</a>
+          <a class="btn ghost" href="#spec">어떻게 만들었나요?</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="art-card">
+          <span class="spark s1">✦</span>
+          <span class="spark s2">✦</span>
+          <span class="spark s3">✧</span>
+          <img src="img/main.png" alt="개굴상회 대표 개구리 캐릭터">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section id="stickers">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>오늘 기분에 맞는 개굴</h2>
+          <p>표정 하나로 하루가 설명되는 여덟 마리.</p>
+        </div>
+        <div class="rule"></div>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="thumb"><span class="num">01</span><img src="img/01.png" alt="오케이 / 좋아요 스티커"></div>
+          <h3>오케이 / 좋아요</h3>
+          <p>엄지는 올렸는데 눈은 아직 회의 중.</p>
+        </article>
+        <article class="card">
+          <div class="thumb"><span class="num">02</span><img src="img/02.png" alt="출근 / 피곤 스티커"></div>
+          <h3>출근 / 피곤</h3>
+          <p>다크서클과 테이크아웃 커피, 아침의 정석.</p>
+        </article>
+        <article class="card">
+          <div class="thumb"><span class="num">03</span><img src="img/03.png" alt="퇴근 / 신남 스티커"></div>
+          <h3>퇴근 / 신남</h3>
+          <p>가방은 어깨에, 마음은 이미 집에.</p>
+        </article>
+        <article class="card">
+          <div class="thumb"><span class="num">04</span><img src="img/04.png" alt="멘붕 / 당황 스티커"></div>
+          <h3>멘붕 / 당황</h3>
+          <p>땀방울과 벌린 입. 할 말을 잃었을 때.</p>
+        </article>
+        <article class="card">
+          <div class="thumb"><span class="num">05</span><img src="img/05.png" alt="눈물 / 짠함 스티커"></div>
+          <h3>눈물 / 짠함</h3>
+          <p>글썽이는 눈에 눈물 한 방울, 짠한 마음.</p>
+        </article>
+        <article class="card">
+          <div class="thumb"><span class="num">06</span><img src="img/06.png" alt="화이팅 스티커"></div>
+          <h3>화이팅</h3>
+          <p>양주먹 불끈, 각진 눈썹으로 각오 완료.</p>
+        </article>
+        <article class="card">
+          <div class="thumb"><span class="num">07</span><img src="img/07.png" alt="고마워 / 꾸벅 스티커"></div>
+          <h3>고마워 / 꾸벅</h3>
+          <p>합장하고 눈 감은 미소, 고맙다는 말 대신.</p>
+        </article>
+        <article class="card">
+          <div class="thumb"><span class="num">08</span><img src="img/08.png" alt="잘자 / 굿밤 스티커"></div>
+          <h3>잘자 / 굿밤</h3>
+          <p>베개와 이불, 오늘은 여기까지.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="preview">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>한 장에 모아 보기</h2>
+          <p>여덟 마리를 한 번에 볼 수 있는 미리보기.</p>
+        </div>
+        <div class="rule"></div>
+      </div>
+      <figure class="wide" style="margin:0">
+        <img src="img/preview-grid.png" alt="개구리 스티커 8종 미리보기 그리드">
+        <figcaption>01 ~ 08, 표정 이름을 함께 적은 미리보기.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="spec">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>규격과 제작 과정</h2>
+          <p>메신저 스티커로 바로 쓸 수 있는 규격에 맞춰 다듬었어요.</p>
+        </div>
+        <div class="rule"></div>
+      </div>
+      <div class="two">
+        <div class="panel">
+          <h3>스티커 규격</h3>
+          <dl class="spec">
+            <div><dt>본체 크기</dt><dd>370 × 320 px</dd></div>
+            <div><dt>가로·세로</dt><dd>짝수 픽셀</dd></div>
+            <div><dt>배경</dt><dd>투명 PNG</dd></div>
+            <div><dt>사방 여백</dt><dd>10 px</dd></div>
+            <div><dt>파일 용량</dt><dd>장당 1 MB 이하</dd></div>
+            <div><dt>메인 이미지</dt><dd>240 × 240 px</dd></div>
+            <div><dt>탭 이미지</dt><dd>96 × 74 px</dd></div>
+          </dl>
+          <div class="mini-row">
+            <div class="mini main"><img src="img/main.png" alt="메인 이미지"><span>메인 240×240</span></div>
+            <div class="mini tab"><img src="img/tab.png" alt="탭 이미지"><span>탭 96×74</span></div>
+          </div>
+        </div>
+        <div class="panel">
+          <h3>만드는 순서</h3>
+          <ol class="steps">
+            <li><b>캐릭터 기획</b> — 동글동글한 선에 조금 멍하고 짠한 표정. 하루에서 자주 쓰는 감정 여덟 개를 골랐어요.</li>
+            <li><b>AI로 그림</b> — 프롬프트를 다듬어 같은 화풍의 개구리를 표정별로 생성했습니다.</li>
+            <li><b>배경 투명화</b> — 테두리와 이어진 흰색만 지워 눈 흰자는 그대로 살렸어요.</li>
+            <li><b>규격 정렬</b> — 370×320 캔버스에 앉히고 사방 여백을 10px로 맞췄습니다.</li>
+            <li><b>검증</b> — 크기·짝수 픽셀·투명도·용량을 스크립트로 한 장씩 확인했어요.</li>
+          </ol>
+          <div class="note">
+            표정만으로 말이 통하도록 글자는 넣지 않았어요. 카피 없이도 쓰임이 분명한 리액션 스티커입니다.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="maker">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>만든 사람</h2>
+          <p>기획부터 규격 검증까지, AI와 함께.</p>
+        </div>
+        <div class="rule"></div>
+      </div>
+      <div class="maker">
+        <img src="img/01.png" alt="오케이 개구리">
+        <div>
+          <h3>Seogineer</h3>
+          <p>
+            산리오처럼 동글동글한 선, 슬픈 개구리처럼 조금 짠한 표정.
+            좋아하는 두 감성을 섞어 <b>완전히 새로운 개구리</b>를 그렸습니다.
+            기존 캐릭터를 베끼지 않고, 이미지 생성 AI로 초안을 만든 뒤
+            투명화·규격 정렬 같은 후처리를 직접 코드로 처리했어요.
+            그림과 설명 어디에도 다른 서비스 이름이나 홍보 문구는 넣지 않았습니다.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot-in">
+    <div><span class="frog">🐸 개굴상회</span> · 오리지널 개구리 스티커 8종</div>
+    <div>만든 사람 Seogineer · AI로 만들고 직접 다듬은 캐릭터</div>
+  </div>
+</footer>
+
+</body>
+</html>
